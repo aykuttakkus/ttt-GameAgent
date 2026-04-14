@@ -1,7 +1,5 @@
 # Intelligent Tic-Tac-Toe Agent
 
-![Project Banner](docs/banner.png)
-
 ## Overview
 This project is an advanced **Tic-Tac-Toe AI Agent** developed to demonstrate core principles of Game Theory and Artificial Intelligence. It features a high-performance engine capable of perfect play, wrapped in a polished graphical user interface with real-time analytics.
 
